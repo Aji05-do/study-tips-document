@@ -1,0 +1,90 @@
+/* === Reset === */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #E3F6F5; /* light background */
+    color: #354F52;           /* dark text */
+  }
+  
+  /* === Header === */
+  .header {
+    background-color: #52796F; /* accent color */
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  /* === Layout === */
+  .layout {
+    display: flex;
+    min-height: 80vh;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 200px;
+    background-color: #BAD7E9; /* soft card background */
+    padding: 1rem;
+  }
+  
+  .sidebar ul {
+    list-style: none;
+  }
+  
+  .sidebar a {
+    display: block;
+    padding: 0.5rem;
+    color: #354F52;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .sidebar a:hover {
+    background-color: #6EA8A1; /* muted hover */
+    color: white;
+    border-radius: 4px;
+  }
+  
+  /* Main content */
+  .main {
+    flex: 1;
+    padding: 1rem;
+  }
+  
+  .main section {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #52796F;
+    color: white;
+    text-align: center;
+    padding: 0.75rem;
+  }
+  
+  /* === Responsive for small screens === */
+  @media (max-width: 768px) {
+    .layout {
+      flex-direction: column; /* stack sidebar and main */
+    }
+  
+    .sidebar {
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+  
+    .sidebar a {
+      text-align: center;
+    }
+  }
+  
